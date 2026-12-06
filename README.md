@@ -21,3 +21,7 @@ The notebook is a Colab workflow and references a CSV and model checkpoint on Go
 ## Repository
 
 `sports_news.ipynb` contains the project code and code with outputs removed. Long example articles and notebook outputs were removed from this sharing copy.
+
+## Team
+
+This group project was presented in the NLP final report by Hong Minh Khang, Nguyen Dieu My, and Ha Huyen Thu. The report does not specify individual task assignments.
