@@ -25,3 +25,5 @@ The notebook is a Colab workflow and references a CSV and model checkpoint on Go
 ## Team
 
 This group project was presented in the NLP final report by Hong Minh Khang, Nguyen Dieu My, and Ha Huyen Thu. The report does not specify individual task assignments.
+
+[Read the group final report (PDF)](AC3110E_20251_Group2_FinalReport.pdf).
